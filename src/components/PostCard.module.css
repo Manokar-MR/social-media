@@ -1,0 +1,78 @@
+.card {
+  display: flex;
+  gap: 1rem;
+  padding: 1.1rem 1.25rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  transition: background 0.12s ease;
+}
+
+.card:hover {
+  background: var(--surface-muted);
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.meta {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.content {
+  margin: 0 0 0.85rem;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  max-width: 420px;
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0;
+  border: none;
+  background: none;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  transition: color 0.12s ease;
+}
+
+.action:hover {
+  color: var(--brand);
+}
+
+.liked {
+  color: var(--like);
+}
+
+.liked:hover {
+  color: var(--like);
+}
+
+.icon {
+  width: 1.1rem;
+  height: 1.1rem;
+}
